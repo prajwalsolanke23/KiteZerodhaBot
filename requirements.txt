@@ -1,0 +1,7 @@
+yfinance
+pandas
+pyotp
+python-dotenv
+playwright
+playwright-stealth
+ruff

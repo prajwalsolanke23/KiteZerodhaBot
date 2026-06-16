@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environment Variables (CRITICAL TO KEEP PRIVATE)
+.env
+
+# Virtual Environment
+venv/
+
+# Node
+node_modules/
+npm-debug.log
+dashboard/dist/
+dashboard/.env.local
+
+# Kite Session State (CRITICAL TO KEEP PRIVATE)
+data/state.json
+data/*.json
+
+# Ruff / Linting
+.ruff_cache/
+
+# OS Files
+.DS_Store
